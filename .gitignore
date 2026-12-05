@@ -1,0 +1,10 @@
+# 编译产物（exe 只放在 GitHub Releases 里）
+dist/
+
+# 自检日志
+selftest.log
+selftest.raw.log
+
+# 临时的截图 / 备份
+*.bak
+.mcdl-backup/
